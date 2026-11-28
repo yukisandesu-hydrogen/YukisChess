@@ -1,0 +1,7 @@
+{
+  "appId": "com.yukis.chess",
+  "appName": "Yukis Chess",
+  "webDir": "www",
+  "backgroundColor": "#12060a",
+  "android": { "allowMixedContent": false }
+}
